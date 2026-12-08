@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tap Görək — SadPocket Games</title>
+  <style>
+    :root {
+      --bg: #0e1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #f0f6fc;
+      --muted: #8b949e;
+      --green: #538d4e;
+      --yellow: #b59f3b;
+      --blue: #0092bc;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top, #182235, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .container {
+      max-width: 720px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .tiles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .tile {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 20px;
+      color: #fff;
+    }
+    .g { background: var(--green); }
+    .y { background: var(--yellow); }
+    .b { background: var(--blue); }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    .studio { color: var(--muted); font-size: 0.95rem; margin-bottom: 18px; }
+    p { line-height: 1.6; color: #d0d7de; margin-bottom: 22px; }
+    .modes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+    .mode {
+      background: #0d1117;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+    .mode strong { display: block; margin-bottom: 4px; color: #fff; }
+    .mode span { color: var(--muted); font-size: 0.82rem; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .btn-primary { background: var(--green); color: #fff; }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    footer a { color: #58a6ff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="tiles" aria-hidden="true">
+      <div class="tile g">T</div>
+      <div class="tile y">A</div>
+      <div class="tile b">P</div>
+      <div class="tile g" style="margin-left:8px">G</div>
+      <div class="tile b">Ö</div>
+      <div class="tile y">R</div>
+      <div class="tile g">Ə</div>
+      <div class="tile b">K</div>
+    </div>
+    <h1>Tap Görək</h1>
+    <div class="studio">SadPocket Games tərəfindən</div>
+    <p>
+      Tap Görək — Azərbaycan dilində gündəlik və limitsiz söz tapmacaları toplusudur.
+      Gündəlik Söz, Vafli, Əlaqə (4×4), İkili/Dördlü Söz, Şəhər Tap və Dostunu Sına rejimləri ilə lüğət ehtiyatınızı sınayın və dostlarınızla yarışın.
+    </p>
+    <div class="modes">
+      <div class="mode"><strong>Gündəlik Söz &amp; Mövzular</strong><span>4–11 hərfli Azərbaycan sözləri</span></div>
+      <div class="mode"><strong>Əlaqə (4×4) &amp; Vafli</strong><span>Kateqoriya qrupları və 5×5 şəbəkə</span></div>
+      <div class="mode"><strong>Şəhər Tap &amp; Çağırış</strong><span>Şəhərləri tap, dostunu sına</span></div>
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=az.sozoyunu.app" target="_blank" rel="noopener">Google Play-də Yüklə</a>
+      <a class="btn btn-secondary" href="./privacy-policy.html">Məxfilik Siyasəti / Privacy Policy</a>
+    </div>
+    <footer>
+      <span>© 2026 SadPocket Games</span>
+      <span>Əlaqə: <a href="mailto:sadpocketgames@gmail.com">sadpocketgames@gmail.com</a></span>
+    </footer>
+  </main>
+</body>
+</html>
